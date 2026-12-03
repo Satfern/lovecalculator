@@ -8,7 +8,7 @@ body {
 #container-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 15px;
+  gap: 20px;
 }
 
 #container-flex{
@@ -26,6 +26,7 @@ body {
 
 .name-text{
   height: 15px;
+  width: 100%;
   text-align: center;
   resize: none;
   border-radius: 15px;
